@@ -4,7 +4,7 @@ Projektuję i drukuję w 3D w Katowicach. Piszę generatory parametryczne — us
 
 ## Projekty
 
-| | |
+| Projekt | Co to jest |
 |---|---|
 | **[morfa.pl](https://morfa.pl)** | generatory rzeczy do druku 3D: pudełka, wizytówki i zawieszki, panele ścienne, klapki z TPU |
 | **[dog3dasie.pl](https://dog3dasie.pl)** | drukowane pomoce terapeutyczne i dydaktyczne, gadżety dla psiarzy |
@@ -13,5 +13,5 @@ Projektuję i drukuję w 3D w Katowicach. Piszę generatory parametryczne — us
 
 ## Narzędzia
 
-Druk: Anycubic Kobra 2 Max, Bambu Lab P1P · PETG, PLA+, TPU
-Kod: Java, Python, JavaScript, three.js, OpenSCAD
+- **Druk:** Anycubic Kobra 2 Max, Bambu Lab P1P · PETG, PLA+, TPU
+- **Kod:** Java, Python, JavaScript, three.js, OpenSCAD
